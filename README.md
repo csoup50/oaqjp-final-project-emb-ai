@@ -1,1 +1,3 @@
-# Repository for final project
+# Final project
+
+A Flask application that analyzes customer feedback with Watson NLP.
